@@ -1,0 +1,33 @@
+2023.05.23 16:58:30 INFO  Started: Metals version 0.11.12 in workspace '/Users/mac/Desktop/Work/BA4/PPOS/Projet/pps23-projet-sha-rox/done' for client Visual Studio Code 1.78.2.[0m
+mai 23, 2023 4:58:30 PM org.flywaydb.core.internal.license.VersionPrinter printVersionOnly
+INFOS: Flyway Community Edition 9.16.3 by Redgate
+mai 23, 2023 4:58:30 PM org.flywaydb.core.internal.license.VersionPrinter printVersion
+INFOS: See release notes here: https://rd.gt/416ObMi
+mai 23, 2023 4:58:30 PM org.flywaydb.core.internal.license.VersionPrinter printVersion
+INFOS: 
+mai 23, 2023 4:58:30 PM org.flywaydb.core.internal.database.base.BaseDatabaseType createDatabase
+INFOS: Database: jdbc:h2:file:/Users/mac/Desktop/Work/BA4/PPOS/Projet/pps23-projet-sha-rox/done/.metals/metals (H2 2.1)
+mai 23, 2023 4:58:30 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+INFOS: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+mai 23, 2023 4:58:30 PM org.flywaydb.core.internal.command.DbValidate validate
+INFOS: Successfully validated 4 migrations (execution time 00:00.008s)
+mai 23, 2023 4:58:30 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+INFOS: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+mai 23, 2023 4:58:30 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+INFOS: Current version of schema "PUBLIC": << Empty Schema >>
+mai 23, 2023 4:58:30 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+INFOS: Migrating schema "PUBLIC" to version "1 - Create tables"
+mai 23, 2023 4:58:31 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+INFOS: Migrating schema "PUBLIC" to version "2 - Server discovery"
+mai 23, 2023 4:58:31 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+INFOS: Migrating schema "PUBLIC" to version "3 - Jar symbols"
+mai 23, 2023 4:58:31 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+INFOS: Migrating schema "PUBLIC" to version "4 - Fingerprints"
+mai 23, 2023 4:58:31 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+INFOS: Successfully applied 4 migrations to schema "PUBLIC", now at version v4 (execution time 00:00.027s)
+2023.05.23 16:58:31 INFO  time: initialize in 0.46s[0m
+2023.05.23 16:58:31 WARN  Build server is not auto-connectable.[0m
+2023.05.23 16:58:31 WARN  no build tool detected in workspace '/Users/mac/Desktop/Work/BA4/PPOS/Projet/pps23-projet-sha-rox/done'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. [0m
+2023.05.24 09:04:14 INFO  Shutting down server[0m
+2023.05.24 09:04:14 INFO  shutting down Metals[0m
+2023.05.24 09:04:14 INFO  Exiting server[0m

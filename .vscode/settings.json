@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "__config": "c",
+        "bmblock.h": "c",
+        "error.h": "c",
+        "cstdio": "c"
+    },
+    "files.watcherExclude": {
+        "**/target": true
+    }
+}
